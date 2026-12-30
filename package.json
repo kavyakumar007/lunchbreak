@@ -1,0 +1,10 @@
+{
+  "name": "lunchbreak",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Independent meal search experiment with a local preference classifier",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tests/search.cjs && node tests/students.cjs && node tests/fresh.cjs"
+  }
+}

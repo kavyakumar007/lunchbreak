@@ -1,0 +1,306 @@
+[
+  [
+    "Q01",
+    "Filters",
+    "Light veg lunch under ₹250 in 20 min",
+    "Khichdi, Idli, Lemon rice",
+    "Khichdi, Idli, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q02",
+    "Filters",
+    "Something light under ₹250 within 20 minutes",
+    "Khichdi, Idli, Salad, Lemon rice",
+    "Khichdi, Idli, Salad, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q03",
+    "Filters",
+    "Filling veg lunch, ₹250, 35 min break, 10 min to eat",
+    "Khichdi, Idli, Wraps, Dosa, Lemon rice",
+    "Khichdi, Idli, Wraps, Dosa, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q04",
+    "Filters",
+    "Chicken under ₹250 in 20 min",
+    "Salad",
+    "Salad",
+    "Pass"
+  ],
+  [
+    "Q05",
+    "Filters",
+    "Non-veg within Rs. 261, 33 mins",
+    "Salad, Biryani",
+    "Salad, Biryani",
+    "Pass"
+  ],
+  [
+    "Q06",
+    "Filters",
+    "Halka veg khana 200 mein 20 min",
+    "Khichdi, Idli, Lemon rice",
+    "Khichdi, Idli, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q07",
+    "Filters",
+    "Veg lunch for ₹150",
+    "Idli, Lemon rice",
+    "Idli, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q08",
+    "Filters",
+    "₹175 in 22 minutes",
+    "Idli, Dosa, Lemon rice",
+    "Idli, Dosa, Lemon rice",
+    "Pass"
+  ],
+  [
+    "Q09",
+    "Filters",
+    "Veg thali under ₹250 in 25 min",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q10",
+    "Filters",
+    "Veg thali up to ₹262 in 25 min",
+    "Thali",
+    "Thali",
+    "Pass"
+  ],
+  [
+    "Q11",
+    "Filters",
+    "Dosa ₹175 in 21 minutes",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q12",
+    "Filters",
+    "Paneer wraps ₹225 in 25 minutes",
+    "Wraps",
+    "Wraps",
+    "Pass"
+  ],
+  [
+    "Q13",
+    "Filters",
+    "₹131 within 60 min",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q14",
+    "Filters",
+    "Chicken under ₹240 within 19 min",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q15",
+    "Filters",
+    "₹132, 26 min break, 10 min to eat",
+    "Idli",
+    "Idli",
+    "Pass"
+  ],
+  [
+    "Q16",
+    "Filters",
+    "Veg under ₹120 in 15 min",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q17",
+    "Filters",
+    "Pizza under ₹280 in 32 min",
+    "Pizza",
+    "Pizza",
+    "Pass"
+  ],
+  [
+    "Q18",
+    "Filters",
+    "Lemon rice ₹150 in 19 min",
+    "No meals",
+    "No meals",
+    "Pass"
+  ],
+  [
+    "Q19",
+    "Clarify",
+    "I need peanut-free food under ₹200",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q20",
+    "Clarify",
+    "Jain thali for ₹300",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q21",
+    "Clarify",
+    "Veg chicken ₹250",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q22",
+    "Clarify",
+    "No onion or garlic please",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q23",
+    "Clarify",
+    "20 min break, 20 min to eat",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q24",
+    "Clarify",
+    "Veg for two ₹250",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q25",
+    "Clarify",
+    "Lunch by 1:30 pm for ₹250",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q26",
+    "Clarify",
+    "Sushi in 20 minutes",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q27",
+    "Clarify",
+    "Veg under 250 or 350",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q28",
+    "Clarify",
+    "Lunch in 0 min",
+    "Clarify",
+    "Clarify",
+    "Pass"
+  ],
+  [
+    "Q29",
+    "Preference",
+    "I could eat a horse",
+    "Hearty",
+    "Hearty",
+    "Pass"
+  ],
+  [
+    "Q30",
+    "Preference",
+    "Absolutely starving today",
+    "Hearty",
+    "Hearty",
+    "Pass"
+  ],
+  [
+    "Q31",
+    "Preference",
+    "I am famished",
+    "Hearty",
+    "Hearty",
+    "Pass"
+  ],
+  [
+    "Q32",
+    "Preference",
+    "Something that feels home cooked",
+    "Comfort",
+    "Comfort",
+    "Pass"
+  ],
+  [
+    "Q33",
+    "Preference",
+    "Missing ghar ka khana today",
+    "Comfort",
+    "Comfort",
+    "Pass"
+  ],
+  [
+    "Q34",
+    "Preference",
+    "Please give it a kick",
+    "Spicy",
+    "Spicy",
+    "Pass"
+  ],
+  [
+    "Q35",
+    "Preference",
+    "I love a bit of chilli",
+    "Spicy",
+    "Spicy",
+    "Pass"
+  ],
+  [
+    "Q36",
+    "Preference",
+    "Halka sa lunch please",
+    "Light",
+    "Light",
+    "Pass"
+  ],
+  [
+    "Q37",
+    "Preference",
+    "Nothing too heavy for lunch",
+    "Light",
+    "Light",
+    "Pass"
+  ],
+  [
+    "Q38",
+    "Preference",
+    "I only want to nibble",
+    "Light",
+    "Light",
+    "Pass"
+  ]
+]

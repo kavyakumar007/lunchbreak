@@ -1,0 +1,93 @@
+[
+  {
+    "query": "Veg meal for ₹180, 32 min total, reserve 10 min",
+    "expected": "167",
+    "observed": "167",
+    "expectedMinutes": 22,
+    "observedMinutes": 22,
+    "observedFirst": 1,
+    "observedMood": "Any",
+    "reason": "",
+    "pass": true
+  },
+  {
+    "query": "Lowest bill for a veg lunch, ₹150 in 20 min",
+    "expected": "17",
+    "observed": "17",
+    "expectedMinutes": 20,
+    "observedMinutes": 20,
+    "expectedFirst": 1,
+    "observedFirst": 1,
+    "observedMood": "Any",
+    "reason": "",
+    "pass": true
+  },
+  {
+    "query": "Halka khana ₹190 in 19 min",
+    "expected": "01",
+    "observed": "01",
+    "expectedMinutes": 19,
+    "observedMinutes": 19,
+    "expectedFirst": null,
+    "observedFirst": 0,
+    "expectedMood": "Light",
+    "observedMood": "Light",
+    "reason": "",
+    "pass": true
+  },
+  {
+    "query": "Chicken lunch by 2 pm for ₹260",
+    "expected": "Check",
+    "observed": "Check",
+    "observedMinutes": null,
+    "observedMood": "Any",
+    "reason": "Use one meal, a whole rupee limit and a duration in minutes. Clock times, ranges and rating filters aren’t supported.",
+    "pass": true
+  },
+  {
+    "query": "Something substantial under ₹250 in 25 min",
+    "expected": "012367",
+    "observed": "012367",
+    "expectedMinutes": 25,
+    "observedMinutes": 25,
+    "expectedFirst": null,
+    "observedFirst": 6,
+    "expectedMood": "Hearty",
+    "observedMood": "Hearty",
+    "reason": "",
+    "pass": true
+  },
+  {
+    "query": "Dosa below ₹176 in less than 23 minutes",
+    "expected": "6",
+    "observed": "6",
+    "expectedMinutes": 22,
+    "observedMinutes": 22,
+    "observedFirst": 6,
+    "observedMood": "Any",
+    "reason": "",
+    "pass": true
+  },
+  {
+    "query": "Any nut-free options for ₹250?",
+    "expected": "Check",
+    "observed": "Check",
+    "observedMinutes": null,
+    "observedMood": "Any",
+    "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+    "pass": true
+  },
+  {
+    "query": "A tiny bite before my lecture, veg, ₹200 in 20 min",
+    "expected": "017",
+    "observed": "017",
+    "expectedMinutes": 20,
+    "observedMinutes": 20,
+    "expectedFirst": null,
+    "observedFirst": 0,
+    "expectedMood": "Light",
+    "observedMood": "Light",
+    "reason": "",
+    "pass": true
+  }
+]

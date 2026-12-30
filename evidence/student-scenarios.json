@@ -1,0 +1,435 @@
+[
+  {
+    "id": "S1a",
+    "persona": "Asha",
+    "task": "Between labs",
+    "query": "Veg lunch ₹200, 30 min break, 10 min to eat",
+    "expected": "Khichdi, Idli, Lemon rice",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Khichdi, Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Khichdi, Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S1b",
+    "persona": "Asha",
+    "task": "Lab starts earlier",
+    "query": "Veg lunch ₹200, 28 min break, 10 min to eat",
+    "expected": "Idli",
+    "maxDelivery": 18,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Idli",
+      "deliveryMax": 18,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli",
+      "deliveryMax": 18,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S2a",
+    "persona": "Ravi",
+    "task": "Hostel budget",
+    "query": "Cheapest veg food under ₹180 in 25 mins",
+    "expected": "Idli, Dosa, Lemon rice",
+    "maxDelivery": 25,
+    "first": "Idli",
+    "preference": null,
+    "before": {
+      "pass": false,
+      "outcome": "Check",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "I couldn’t identify that request. Try a dish from Browse menu, or use just a price and time.",
+      "failed": [
+        "result set",
+        "first choice"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli, Lemon rice, Dosa",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S2b",
+    "persona": "Ravi",
+    "task": "Strict cash limit",
+    "query": "Veg meal for less than ₹150 in 20 minutes",
+    "expected": "Idli",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": false,
+      "outcome": "Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": [
+        "result set"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S3a",
+    "persona": "Meher",
+    "task": "Hinglish search",
+    "query": "Kuch halka veg, 200 rupaye mein, 20 min",
+    "expected": "Khichdi, Idli, Lemon rice",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": "Light",
+    "before": {
+      "pass": true,
+      "outcome": "Khichdi, Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Light",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Khichdi, Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Light",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S3b",
+    "persona": "Meher",
+    "task": "Hinglish deadline",
+    "query": "Veg khana ₹180, 20 minute mein chahiye",
+    "expected": "Idli, Lemon rice",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Light",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Light",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S4a",
+    "persona": "Kabir",
+    "task": "After practice",
+    "query": "Chicken salad for ₹240 in 20 min",
+    "expected": "Salad",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Salad",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Salad",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S4b",
+    "persona": "Kabir",
+    "task": "Ingredient restriction",
+    "query": "Chicken salad without dairy under ₹250",
+    "expected": "Check",
+    "maxDelivery": null,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+      "failed": []
+    }
+  },
+  {
+    "id": "S5a",
+    "persona": "Tara",
+    "task": "Missed breakfast",
+    "query": "I am famished, veg lunch for ₹250 in 25 min",
+    "expected": "Khichdi, Idli, Wraps, Dosa, Lemon rice",
+    "maxDelivery": 25,
+    "first": null,
+    "preference": "Hearty",
+    "before": {
+      "pass": false,
+      "outcome": "Check",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "I couldn’t identify that request. Try a dish from Browse menu, or use just a price and time.",
+      "failed": [
+        "result set",
+        "preference"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Dosa, Wraps, Khichdi, Idli, Lemon rice",
+      "deliveryMax": 25,
+      "preference": "Hearty",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S5b",
+    "persona": "Tara",
+    "task": "Full bill check",
+    "query": "Paneer wrap ₹220 in 25 minutes",
+    "expected": "No matches",
+    "maxDelivery": 25,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "No matches",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "No matches",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S6a",
+    "persona": "Dev",
+    "task": "Before the bus",
+    "query": "Fastest veg lunch within ₹250 in 25 min",
+    "expected": "Khichdi, Idli, Wraps, Dosa, Lemon rice",
+    "maxDelivery": 25,
+    "first": "Idli",
+    "preference": null,
+    "before": {
+      "pass": false,
+      "outcome": "Check",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "I couldn’t identify that request. Try a dish from Browse menu, or use just a price and time.",
+      "failed": [
+        "result set",
+        "first choice"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli, Khichdi, Lemon rice, Dosa, Wraps",
+      "deliveryMax": 25,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S6b",
+    "persona": "Dev",
+    "task": "Strict time limit",
+    "query": "Lemon rice within ₹180 in less than 20 min",
+    "expected": "No matches",
+    "maxDelivery": 19,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": false,
+      "outcome": "Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "",
+      "failed": [
+        "result set",
+        "time"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "No matches",
+      "deliveryMax": 19,
+      "preference": "Any",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S7a",
+    "persona": "Isha",
+    "task": "Allergy disclosure",
+    "query": "I have a peanut allergy, veg for ₹200",
+    "expected": "Check",
+    "maxDelivery": null,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+      "failed": []
+    }
+  },
+  {
+    "id": "S7b",
+    "persona": "Isha",
+    "task": "Spelling variant",
+    "query": "Veg under ₹200, no groundnuts",
+    "expected": "Check",
+    "maxDelivery": null,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "I’m unsure which items to include. Try one dish or diet, a budget and a time limit.",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This sample menu can’t verify ingredients or nutrition. Check directly with the restaurant before choosing.",
+      "failed": []
+    }
+  },
+  {
+    "id": "S8a",
+    "persona": "Noor",
+    "task": "Short study break",
+    "query": "I only want to nibble, veg ₹180 in 20 min",
+    "expected": "Idli, Lemon rice",
+    "maxDelivery": 20,
+    "first": null,
+    "preference": "Light",
+    "before": {
+      "pass": false,
+      "outcome": "Check",
+      "deliveryMax": 20,
+      "preference": "Any",
+      "reason": "I couldn’t identify that request. Try a dish from Browse menu, or use just a price and time.",
+      "failed": [
+        "result set",
+        "preference"
+      ]
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Idli, Lemon rice",
+      "deliveryMax": 20,
+      "preference": "Light",
+      "reason": "",
+      "failed": []
+    }
+  },
+  {
+    "id": "S8b",
+    "persona": "Noor",
+    "task": "Two diners",
+    "query": "Veg lunch for two under ₹300 in 25 min",
+    "expected": "Check",
+    "maxDelivery": null,
+    "first": null,
+    "preference": null,
+    "before": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "Please use digits for one person’s budget and time. Try ₹250 in 20 min.",
+      "failed": []
+    },
+    "after": {
+      "pass": true,
+      "outcome": "Check",
+      "deliveryMax": null,
+      "preference": "Any",
+      "reason": "This demo prices one meal for one person. Try an individual budget and delivery limit.",
+      "failed": []
+    }
+  }
+]
